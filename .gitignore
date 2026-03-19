@@ -1,0 +1,39 @@
+# Build artifacts
+build/
+*.o
+*.so
+*.pyc
+__pycache__/
+
+# SU2 output files
+*.vtk
+*.vtu
+*.plt
+*.dat
+*.csv
+*.su2
+restart_*.dat
+solution_*.dat
+flow.*
+surface_flow.*
+adjoint.*
+surface_adjoint.*
+history.*
+
+# Kaggle
+.kaggle/
+kaggle.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Results (download separately)
+results/
+output/
